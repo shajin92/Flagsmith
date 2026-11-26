@@ -19,4 +19,3 @@ node flagpilot/src/cli.mjs doctor
 ```
 
 `.env` holds the local admin API key and dashboard login. It is git-ignored; do not commit it.
-The demo walkthrough for the videos is in [DEMO.md](DEMO.md).
