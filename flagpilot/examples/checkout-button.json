@@ -1,0 +1,11 @@
+{
+  "name": "Checkout button copy",
+  "hypothesis": "Changing the checkout button from 'Buy now' to 'Pay securely' will increase completed purchases, because it addresses payment-trust hesitation at the last step.",
+  "flag": {
+    "name": "checkout_button",
+    "control": "Buy now",
+    "variants": [{ "key": "pay_securely", "value": "Pay securely", "percent": 50 }]
+  },
+  "metric": { "name": "Purchases", "event": "purchase", "aggregation": "occurrence", "goal": "increase" },
+  "rollout_percent": 100
+}

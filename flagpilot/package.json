@@ -1,0 +1,14 @@
+{
+  "name": "flagpilot",
+  "version": "0.1.0",
+  "description": "Prompt-to-experiment agent tooling for Flagsmith Experimentation, with human approval built in.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "bin": { "flagpilot": "src/cli.mjs", "flagpilot-mcp": "src/mcp.mjs" },
+  "scripts": { "test": "node --test" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  }
+}

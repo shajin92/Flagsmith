@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "flagpilot": { "command": "node", "args": ["flagpilot/src/mcp.mjs"] }
+  }
+}
